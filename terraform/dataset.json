@@ -1,0 +1,37 @@
+{
+  "CloudDictionary": [
+    {
+      "PutRequest": {
+        "Item": {
+          "term": { "S": "ec2" },
+          "display_term": { "S": "Amazon EC2" },
+          "definition": {
+            "S": "Elastic Compute Cloud provides scalable virtual servers in the AWS cloud."
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "term": { "S": "s3" },
+          "display_term": { "S": "Amazon S3" },
+          "definition": {
+            "S": "Simple Storage Service is an object storage service offering industry-leading scalability and durability."
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "term": { "S": "lambda" },
+          "display_term": { "S": "AWS Lambda" },
+          "definition": {
+            "S": "A serverless compute service that lets you run code without provisioning or managing servers."
+          }
+        }
+      }
+    }
+  ]
+}

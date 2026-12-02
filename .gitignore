@@ -1,0 +1,18 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.zip
+.terraform.lock.hcl
+
+# Node & React
+**/node_modules/
+**/dist/
+**/.env
+**/.env.local
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
